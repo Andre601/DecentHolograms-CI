@@ -1,4 +1,5 @@
 # DecentHolograms CI
+[![CI Build](https://github.com/Andre601/DecentHolograms-CI/actions/workflows/ci.yml/badge.svg)](https://github.com/Andre601/DecentHolograms-CI/actions/workflows/ci.yml)
 
 This repository acts as an unofficial CI System, that builds jar files from [DecentHolograms](https://github.com/DecentSoftware-eu/DecentHolograms) whenever there has been a change.
 
